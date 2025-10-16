@@ -1,0 +1,104 @@
+/* Estilos específicos solo para el botón Volver */
+.btn-volver-custom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f85e5e;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.btn-volver-custom:hover {
+  background-color: #df0101;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  color: white;
+  text-decoration: none;
+}
+.btn-volver-custom:active {
+  transform: translateY(0);
+}
+
+.btn-volver-custom i {
+  margin-right: 6px;
+  font-size: 16px;
+}
+
+/* Estilos responsivos específicos para el botón */
+@media (max-width: 768px) {
+  .btn-volver-custom {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .btn-volver-custom i {
+    font-size: 14px;
+    margin-right: 4px;
+  }
+}
+
+/* Estilos existentes del header (simulados para el ejemplo) */
+.main-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dee2e6;
+  
+}
+.container-fluid {
+  width: 100%;
+  padding-right: 10px;
+  padding-left: 10px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.container-xl {
+  max-width: 1140px;
+}
+
+.d-flex {
+  display: flex !important;
+}
+.py-3 {
+  padding-top: 0.7rem !important;
+  padding-bottom: 0.7rem !important;
+}
+
+.align-items-center {
+  align-items: center !important;
+}
+
+.justify-content-between {
+  justify-content: space-between !important;
+}
+
+.logo {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* .sitename {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+} */
+
+/* Estilos de ejemplo para el contenido */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.content {
+  padding: 2rem;
+  max-width: 1140px;
+  margin: 0 auto;
+}

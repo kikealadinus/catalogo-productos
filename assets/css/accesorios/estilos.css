@@ -1,0 +1,43 @@
+.product-item {
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.product-item:hover {
+    transform: translateY(-5px);
+}
+.product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #d40000;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
+.product-rating i {
+    font-size: 0.9rem;
+}
+.text-decoration-line-through {
+    text-decoration: line-through;
+}
+.color-dot {
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+}
+
+.product-price {
+    color: #fd2929e8 !important;
+    font-size: 1.1rem !important;
+    font-weight: bold;
+}
+
+.text-muted {
+    font-size: 0.9rem !important;
+    color: rgba(146, 145, 144, 0.664) !important;
+}

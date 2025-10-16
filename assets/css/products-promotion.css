@@ -1,0 +1,292 @@
+/* Estilos para la sección de productos en promoción */
+.featured-products-row {
+    margin-top: -3rem !important;
+}
+
+.promotion-product-card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.promotion-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.promotion-product-image {
+    position: relative;
+    overflow: hidden;
+    height: 220px;
+    background: #fcfcfc;
+}
+.promotion-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 15px;
+    transition: transform 0.5s ease;
+}
+.promotion-product-card:hover .promotion-product-image img {
+    transform: scale(1.05);
+}
+
+/* ESTILOS DE SOBRESCRITURA TOTAL - FORZAR ESTILOS */
+.promotion-product-card .promotion-product-image .promotion-badges-container,
+.promotion-product-card .promotion-product-image .product-badges-left {
+    all: unset !important;
+    position: absolute !important;
+    top: 10px !important;
+    left: 10px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    z-index: 9999 !important;
+    align-items: flex-start !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* BADGES INDIVIDUALES - RESET COMPLETO */
+.promotion-product-card .promotion-product-image .promotion-badges-container .promotion-single-badge,
+.promotion-product-card .promotion-product-image .product-badges-left .product-badge,
+.promotion-product-card .promotion-product-image .promotion-badges-container span,
+.promotion-product-card .promotion-product-image .product-badges-left span {
+    all: unset !important;
+    background: linear-gradient(135deg, #3498db, #014e81) !important;
+    color: white !important;
+    padding: 4px 12px !important;
+    border-radius: 10px !important;
+    font-size: 0.6rem !important;
+    font-weight: bold !important;
+    /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important; */
+    /* border: 1px solid rgba(255, 255, 255, 0.3) !important; */
+    text-align: center !important;
+    min-width: 70px !important;
+    backdrop-filter: blur(5px) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    display: block !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+    font-family: 'Times New Roman', Times, serif !important;
+}
+
+/* DESCUENTO - RESET COMPLETO */
+.promotion-product-card .promotion-product-image .discount-badge-container,
+.promotion-product-card .promotion-product-image .promotion-discount-container {
+    all: unset !important;
+    position: absolute !important;
+    top: 10px !important;
+    right: 9px !important;
+    z-index: 9999 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.promotion-product-card .promotion-product-image .discount-badge-container .discount-badge,
+.promotion-product-card .promotion-product-image .promotion-discount-container .promotion-discount-badge {
+    all: unset !important;
+    background: rgb(255, 0, 0) !important;
+    color: white !important;
+    padding: 6px 1px !important;
+    border-radius: 20px !important;
+    font-size: 0.9rem !important;
+    font-weight: 800 !important;
+    /* box-shadow: 0 4px 12px rgba(255, 71, 87, 0.4) !important; */
+    min-width: 60px !important;
+    text-align: center !important;
+    /* text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important; */
+    /* border: 2px solid rgba(255, 255, 255, 0.3) !important; */
+    display: block !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+    font-family: 'Times New Roman', Times, serif !important;
+}
+
+.promotion-product-info {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-header {
+    margin-bottom: 15px;
+}
+
+.product-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: -5px;
+    line-height: 1.3;
+    height: 2.6em;
+    overflow: hidden;
+    display: -webkit-box;
+    display: block !important;
+    text-align: center !important;
+}
+
+.product-category {
+    font-size: 0.9rem;
+    color: #1900ff;;
+    font-weight: bold;
+    text-align: center;
+    display: block !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+}
+
+.price-section {
+    margin-bottom: 15px;
+}
+.price-comparison {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.original-price {
+    font-size: 0.9rem;
+    color: #6c757d;
+    text-decoration: line-through;
+}
+
+.promo-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ff0000;
+}
+
+.savings-info {
+    font-size: 0.85rem;
+    color: #006e00ee;
+    font-weight: 900;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 0.9rem;
+}
+
+.rating-count {
+    font-size: 0.80rem;
+    color: #6c757d;
+}
+
+.product-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 20px;
+    min-height: 40px;
+}
+
+.feature-tag {
+    background: #eef1f5;
+    color: #020202;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    border: 1px solid #e9ecef;
+    flex: 1;
+    min-width: calc(50% - 5px);
+    text-align: center;
+}
+
+.product-actions {
+    margin-top: auto;
+}
+
+.btn-whatsapp {
+    width: 100%;
+    background-color: #25d367;
+    border: none;
+    color: white;
+    font-weight: 900;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.btn-whatsapp:hover {
+    background: linear-gradient(135deg, #128c7e, #029b89);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+.btn-whatsapp:active {
+    transform: translateY(0);
+}
+
+/* Estados de disponibilidad */
+.promotion-product-card.out-of-stock .promotion-product-image {
+    opacity: 0.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .promotion-product-image {
+        height: 200px;
+    }
+    
+    .promotion-product-info {
+        padding: 15px;
+    }
+    
+    .product-name {
+        font-size: 1rem;
+        height: 2.4em;
+    }
+    
+    .feature-tag {
+        min-width: 100%;
+        font-size: 0.7rem;
+    }
+    
+    .btn-whatsapp {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .promotion-product-image {
+        height: 180px;
+    }
+    
+    .product-badges {
+        top: 8px;
+        left: 8px;
+    }
+    
+    .discount-badge {
+        top: 8px;
+        right: 8px;
+        padding: 4px 8px;
+        font-size: 0.75rem;
+    }
+}

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>K&M-Technology</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="assets/img/hymicon3.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/drift-zoom/drift-basic.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <!-- <link href="assets/css/descuentos.css" rel="stylesheet"> -->
+    <!-- <link href="assets/css/promocion.css" rel="stylesheet"> -->
+    <link href="assets/css/products-promotion.css" rel="stylesheet">
+    <link href="assets/css/whatsapp-floating.css" rel="stylesheet">
+
+    <style>
+        .offer-badge {
+            margin-top: -4rem !important;
+        }
+    </style>
+</head>
+
+<body class="index-page">
+
+    <header id="header" class="header sticky-top">
+        <!-- Top Bar -->
+        <div class="top-bar py-2">
+            <div class="container-fluid container-xl">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 d-none d-lg-flex">
+                        
+                    </div>
+
+                    <div class="col-lg-4 col-md-12 text-center">
+                        <div class="announcement-slider swiper init-swiper">
+                            <script type="application/json" class="swiper-config">
+                                    {
+                                    "loop": true,
+                                    "speed": 600,
+                                    "autoplay": {
+                                        "delay": 5000
+                                    },
+                                    "slidesPerView": 1,
+                                    "direction": "vertical",
+                                    "effect": "slide"
+                                    }
+                            </script>
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">🚚 Entregas gratuitos en la ciudad de Oruro</div>
+                                <div class="swiper-slide">💰 Envíos por cobrar a otros Departamentos.</div>
+                                <div class="swiper-slide">🎁 Productos originales y precios accesibles</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="main-header">
+            <div class="container-fluid container-xl">
+                <div class="d-flex py-3 align-items-center justify-content-between">
+                    <!-- Logo -->
+                    <a href="#" class="logo d-flex align-items-center">
+                        <!-- Uncomment the line below if you also wish to use an image logo -->
+                        <img src="assets/img/logoamzon1.png" alt="">
+                        <h1 class="sitename">K&M-Technology</h1>
+                    </a>
+                    <!-- Actions -->
+                    <div class="header-actions d-flex align-items-center justify-content-end">
+                        <!-- Wishlist -->
+                        <!-- <a href="https://wa.me/XXXXXXXXXX" class="header-action-btn d-none d-md-block" target="_blank">
+                            <i class="bi bi-whatsapp" style="color: #25D366;"></i>
+                        </a> -->
+                        <!-- Mobile Navigation Toggle -->
+                        <i class="mobile-nav-toggle d-xl-none bi bi-list me-0"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="header-nav">
+            <div class="container-fluid container-xl position-relative">
+                <nav id="navmenu" class="navmenu">
+                    <ul>
+                        <li><a href="index.html">Principal</a></li>
+                        <li><a href="./partials/accesorios/categoria.html">Accesorios</a></li>
+                        <li><a href="./partials/cargadores/categoria.html">Cargadores</a></li>
+                        <li><a href="./partials/deportes/categoria.html">Deportes</a></li>
+                        <li><a href="./partials/electronicos/categoria.html">Electrónicos</a></li>
+                        <li><a href="./partials/fisioterapias/categoria.html">Fisioterapia</a></li>
+                        <li><a href="./partials/herramientas/categoria.html">Herramientas</a></li>
+                        <li><a href="./partials/hogar/categoria.html">Hogar</a></li>
+                        <li><a href="./partials/moda-bellezas/categoria.html">Moda y Belleza</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Mobile Search Form -->
+        <div class="collapse" id="mobileSearch">
+            <div class="container">
+                <form class="search-form">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search for products">
+                        <button class="btn" type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main class="main" style="background: rgb(250, 190, 190);">
+        <section id="best-sellers" class="best-sellers section">
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Catálogo de Productos Europeos, <i class="bi bi-amazon" style="font-size: 1.4rem;"></i>mazon</h2>
+                <p><i>Mostrando productos por categorías, seleccione una imagen para ver los productos</i></p>
+            </div>
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <div class="row g-4" id="best-sellers-container">
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Promoción -->
+        <section id="call-to-action" class="call-to-action section">
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="main-content text-center" data-aos="zoom-in" data-aos-delay="200">
+                            <!-- Badge de Oferta -->
+                            <div class="offer-badge" data-aos="fade-down" data-aos-delay="250">
+                                <span class="limited-time">Tiempo limitado</span>
+                                <span class="offer-text">Descuentos Especiales</span>
+                            </div>
+                            <!-- Título Principal -->
+                            <h2 data-aos="fade-up" data-aos-delay="300">Venta Flash Exclusiva</h2>
+                            <!-- Subtítulo -->
+                            <p class="subtitle" data-aos="fade-up" data-aos-delay="350">No te pierdas nuestra mayor
+                                oferta de la semana. Productos de primera calidad a precios inmejorables solo durante
+                                los próximas días.</p>
+                            <!-- Countdown Real -->
+                            <div class="countdown-wrapper" data-aos="fade-up" data-aos-delay="400">
+                                <div class="countdown d-flex justify-content-center" data-count="2025/10/15 23:59:59">
+                                    <div>
+                                        <h3 class="count-days"></h3>
+                                        <h4>Días</h4>
+                                    </div>
+                                    <div>
+                                        <h3 class="count-hours"></h3>
+                                        <h4>Horas</h4>
+                                    </div>
+                                    <div>
+                                        <h3 class="count-minutes"></h3>
+                                        <h4>Min</h4>
+                                    </div>
+                                    <div>
+                                        <h3 class="count-seconds"></h3>
+                                        <h4>Seg</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row featured-products-row" data-aos="fade-up" data-aos-delay="500">
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row gy-3 align-items-center">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="copyright">
+                            <p>© <span>Copyright</span> <strong class="sitename">Nogales</strong>. Reservados todos los
+                                derechos.
+                            </p>
+                        </div>
+                        <div class="credits mt-1">
+                            Desarrollado por <a href="#">Nogales</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 col-md-12">
+                        <div
+                            class="d-flex flex-wrap justify-content-lg-end justify-content-center align-items-center gap-4">
+                            <div class="payment-methods">
+                                <div class="payment-icons">
+                                    <a href="https://bit.ly/Nogales71">
+                                        <i class="bi bi-whatsapp" aria-label="Whatsapp"></i>
+                                    </a>
+                                    <a href="https://www.facebook.com/kmaccesoriosdetecnologia/" target="_blank" rel="noopener noreferrer">
+                                        <i class="bi bi-facebook" aria-label="Facebook"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-instagram" aria-label="Instagram"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-tiktok" aria-label="Tik Tok"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-youtube" aria-label="Youtube"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-google" aria-label="Google Pay"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/59176139406?text=Hola,%20me%20interesa%20obtener%20más%20información%20sobre%20sus%20productos"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"
+        style="background-color: red; color: white;">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/drift-zoom/Drift.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Script para las imagenes de catalago inicial por categoria -->
+    <script src="assets/js/data/categories.js"></script>
+    <script src="assets/js//utils/render-category.js"></script>
+    <!-- <script src="assets/js/config-principal/mostrar-products.js"></script> -->
+
+    <!-- <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Renderiza TODOS los productos destacados
+            productRenderer.renderBestSellers('best-sellers-container');
+        });
+    </script> -->
+
+    <!-- Script para el conteo en tiempo real funcionado con main.js -->
+    <script src="assets/js/conteo-promotion/countdown-enhanced.js"></script>
+    <script src="assets/js/conteo-promotion/promotion-products-loader.js"></script>
+    <script src="assets/js/conteo-promotion/maindescuento.js"></script>
+
+    <!-- <script src="assets/js/whatsapp-float.js"></script> -->
+    <script src="assets/js/whatsapp/render-whatsapp.js"></script>
+
+    <script>
+        // Configura tu número real aquí
+        window.SECURE_WHATSAPP_NUMBER = "59176139406"; // Reemplaza con tu número
+    </script>
+
+</body>
+</html>

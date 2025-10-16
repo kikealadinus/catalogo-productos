@@ -1,0 +1,132 @@
+/* Descripción larga del producto */
+.overview-content p {
+  text-align: justify;
+  text-justify: inter-word; /* Distribuye mejor los espacios */
+  color: #555;
+  line-height: 1.7;
+  font-size: 0.96rem;
+  margin-bottom: 0.8rem;
+}
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.highlight-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.438);
+}
+.key-highlights h5 {
+  margin-top: 2rem;
+}
+
+.highlight-card i {
+  color: rgb(0, 0, 0);
+}
+
+.highlight-card h5 {
+  font-size: 1.3rem;
+  margin-top: 0.6rem;
+  margin-bottom: 0.3rem;
+}
+
+.highlight-card p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* --- Detalles Técnicos --- */
+.technical-content {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem 1.8rem;
+}
+
+.technical-content table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.technical-content td {
+  padding: 12px 10px;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 0.95rem;
+}
+
+.technical-content tr:first-child td {
+  border-top: none;
+}
+
+.technical-content tr:last-child td {
+  border-bottom: none;
+}
+
+.technical-content td:first-child {
+  width: 40%;
+  font-weight: 600;
+  color: #666;
+}
+
+.technical-content td:last-child {
+  color: #333;
+}
+
+/* === Technical Details (NiceShop Original) === */
+.technical-content {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem 1.8rem;
+}
+
+.tech-group {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.tech-group:hover {
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.07);
+}
+
+.tech-group h4 {
+  font-size: 1.05rem;
+  color: #0d6efd;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.spec-table {
+  border-top: 1px solid #e5e5e5;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.spec-name {
+  font-weight: 500;
+  color: #666;
+}
+
+.spec-value {
+  color: #333;
+  font-weight: 400;
+}

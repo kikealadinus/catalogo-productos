@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Productos | Accesorios</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="../../assets/img/hymicon3.png" rel="icon">
+    <link href="../../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="../../assets/vendor/drift-zoom/drift-basic.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="../../assets/css/main.css" rel="stylesheet">
+    <link href="../../assets/css/accesorios/estilos.css" rel="stylesheet">
+    <link href="../../assets/css/whatsapp-floating.css" rel="stylesheet">
+    <link href="../../assets/css/btn-volver.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+    <header id="header" class="header sticky-top">
+        <div class="top-bar py-2">
+            <div class="container-fluid container-xl">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 d-none d-lg-flex">
+                        <div class="top-bar-item">
+                            
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-12 text-center">
+                        <div class="announcement-slider swiper init-swiper">
+                            <script type="application/json" class="swiper-config">
+                                    {
+                                    "loop": true,
+                                    "speed": 600,
+                                    "autoplay": {
+                                        "delay": 5000
+                                    },
+                                    "slidesPerView": 1,
+                                    "direction": "vertical",
+                                    "effect": "slide"
+                                    }
+                            </script>
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">🚚 Envío gratuito en la ciudad de Oruro</div>
+                                <div class="swiper-slide">💰 Envíos por cobrar a otros Departamentos.</div>
+                                <div class="swiper-slide">🎁 Productos originales y precios accesibles</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="main-header">
+            <div class="container-fluid container-xl">
+                <div class="d-flex py-3 align-items-center justify-content-between">
+                    <!-- Logo -->
+                    <button class="btn-volver-custom" onclick="window.location.href='../../index.html'">
+                        <i class="bi bi-arrow-left"></i> Volver
+                    </button>
+
+                    <div class="header-actions d-flex align-items-center justify-content-end">
+                        <!-- Mobile Navigation Toggle -->
+                        <i class="mobile-nav-toggle d-xl-none bi bi-list me-0"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-nav">
+            <div class="container-fluid container-xl position-relative">
+                <nav id="navmenu" class="navmenu">
+                    <ul>
+                        <li><a href="../../index.html">Principal</a></li>
+                        <li><a href="../../partials/accesorios/categoria.html">Accesorios</a></li>
+                        <li><a href="../../partials/cargadores/categoria.html">Cargadores</a></li>
+                        <li><a href="../../partials/deportes/categoria.html">Deportes</a></li>
+                        <li><a href="../../partials/electronicos/categoria.html">Electrónicos</a></li>
+                        <li><a href="../../partials/fisioterapias/categoria.html">Fisioterapia</a></li>
+                        <li><a href="../../partials/herramientas/categoria.html">Herramientas</a></li>
+                        <li><a href="../../partials/hogar/categoria.html">Hogar</a></li>
+                        <li><a href="../../partials/moda-bellezas/categoria.html">Moda y Belleza</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="category-products" class="section">
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Productos Relacionados con Accesorios</h2>
+            </div>
+        <div class="container" data-aos="fade-up">
+            <div class="row g-4" id="product-container">
+            <!-- Productos cargados dinámicamente -->
+            </div>
+        </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background fixed">
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row gy-3 align-items-center">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="copyright">
+                            <p>© <span>Copyright</span> <strong class="sitename">Nogales</strong>. Reservados todos los
+                                derechos.
+                            </p>
+                        </div>
+                        <div class="credits mt-1">
+                            Desarrollado por <a href="#">Nogales</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 col-md-12">
+                        <div
+                            class="d-flex flex-wrap justify-content-lg-end justify-content-center align-items-center gap-4">
+                            <div class="payment-methods">
+                                <div class="payment-icons">
+                                    <a href="https://bit.ly/Nogales71">
+                                        <i class="bi bi-whatsapp" aria-label="Whatsapp"></i>
+                                    </a>
+                                    <a href="https://www.facebook.com/kmaccesoriosdetecnologia/" target="_blank" rel="noopener noreferrer">
+                                        <i class="bi bi-facebook" aria-label="Facebook"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-instagram" aria-label="Instagram"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-tiktok" aria-label="Tik Tok"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-youtube" aria-label="Youtube"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-google" aria-label="Google Pay"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/59176139406?text=Hola,%20me%20interesa%20obtener%20más%20información%20sobre%20sus%20productos"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"
+        style="background-color: red; color: white;">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../../assets/vendor/php-email-form/validate.js"></script>
+    <script src="../../assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="../../assets/vendor/aos/aos.js"></script>
+    <script src="../../assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="../../assets/vendor/drift-zoom/Drift.min.js"></script>
+    <script src="../../assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <!-- Main JS File -->
+    <script src="../../assets/js/main.js"></script>
+
+    <script src="../../assets/js/accesorios/accesorio-config.js"></script>
+    <script src="../../assets/js/accesorios/accesorio-render.js"></script>
+    <script src="../../assets/js/accesorios/accesorio-main.js"></script>
+
+    <script type="module" src="../../assets/js/security/route-guard.js"></script>
+
+</body>
+</html>
